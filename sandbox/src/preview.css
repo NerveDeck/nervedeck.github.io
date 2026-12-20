@@ -1,0 +1,8 @@
+/* The app's stylesheet, with Tailwind told to scan the preview renderers. */
+@import "../../../NerveDeck/app/src/styles.css";
+@source "../../../NerveDeck/app/src/overlay/config";
+@source "../../../NerveDeck/app/src/deck/config";
+@source "../../../NerveDeck/app/src/components";
+@source "./";
+
+html, body, #root { height: 100%; margin: 0; overflow: hidden; }

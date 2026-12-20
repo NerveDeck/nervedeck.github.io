@@ -1,0 +1,52 @@
+# Builds the static site (next build → out/) and publishes it with GitHub Pages. Pull requests only
+# build. The daily run picks up new plugins and themes from the registry.
+name: Site
+on:
+  pull_request:
+  push:
+    branches: [master]
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Pull requests read the registry's files from its repository, so they build before (and without)
+      # its Pages site; the published site reads Pages.
+      - run: npm run build
+        env:
+          NEXT_PUBLIC_APP_SITE_URL: ${{ github.event_name == 'pull_request' && 'https://raw.githubusercontent.com/NerveDeck/nervedeck-registry/master/public' || '' }}
+      # After the build: next build writes next-env.d.ts, which declares the image imports.
+      - run: npx tsc --noEmit
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>NerveDeck deck (sandbox)</title>
+  <script>
+    // Before any module: the app's icon module reads the appearance when it loads.
+    document.documentElement.setAttribute("data-theme",
+      new URLSearchParams(location.search).get("appearance") === "light" ? "light" : "dark");
+  </script>
+  <style>
+    html, body, #root { margin: 0; height: 100%; overflow: hidden; background: transparent !important; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="./src/deck-entry.jsx"></script>
+</body>
+</html>

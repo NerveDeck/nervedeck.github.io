@@ -1,0 +1,9 @@
+/* The app's stylesheet, with Tailwind told to scan the deck component it renders. */
+@import "../../../NerveDeck/app/src/styles.css";
+@source "../../../NerveDeck/app/src/components";
+@source "./";
+
+html, body { background: transparent !important; }
+
+/* Breathing room inside the device's screen. */
+#root { box-sizing: border-box; padding: 4%; }

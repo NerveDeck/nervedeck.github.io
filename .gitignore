@@ -1,0 +1,12 @@
+node_modules
+.next
+.dev.vars*
+.env*
+next-env.d.ts
+*.tsbuildinfo
+recordings/
+render/.cache/
+
+out/
+# Written by scripts/fetch-themes.mjs at build time.
+public/api/

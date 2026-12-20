@@ -1,0 +1,8 @@
+/* The app's stylesheet, with Tailwind told to scan everything the config window renders. */
+@import "../../../NerveDeck/app/src/styles.css";
+@source "../../../NerveDeck/app/src";
+
+.sandbox-traffic-lights { position: fixed; top: 0; left: 0; height: 52px; padding-left: 20px; display: flex; gap: 8px; align-items: center; z-index: 50; pointer-events: none; }
+.sandbox-traffic-lights i { width: 12px; height: 12px; border-radius: 50%; background: #ff5f57; box-shadow: inset 0 0 0 .5px rgba(0,0,0,.2); }
+.sandbox-traffic-lights i:nth-child(2) { background: #febc2e; }
+.sandbox-traffic-lights i:nth-child(3) { background: #28c840; }

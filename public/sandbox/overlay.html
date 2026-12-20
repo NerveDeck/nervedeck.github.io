@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>NerveDeck overlay (sandbox)</title>
+  <style>
+    /* Same scheme as the site, or browsers paint the iframe opaque. */
+    :root { color-scheme: light; }
+    html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; }
+    /* On the website a finger on the overlay must still scroll the page; taps still select. */
+    html body.overlay-body { touch-action: pan-y pinch-zoom; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif; }
+    body.recording, body.recording * { cursor: none !important; }
+  </style>
+  <script type="module" crossorigin src="/sandbox/assets/overlay-Dny1m_92.js"></script>
+  <link rel="modulepreload" crossorigin href="/sandbox/assets/soleAction-Duxd2G5n.js">
+  <link rel="modulepreload" crossorigin href="/sandbox/assets/glyph-y4FEn74j.js">
+  <link rel="stylesheet" crossorigin href="/sandbox/assets/overlay-CaaucySi.css">
+</head>
+<body class="overlay-body">
+  <div id="kando-menu" class="hidden"></div>
+</body>
+</html>

@@ -1,0 +1,1 @@
+function o(s,u){if(!s||!u)return!1;const p=r=>{const[t,i=""]=String(r).replace(/^v/,"").split("-",2);return{nums:t.split(".").map(f=>Number.parseInt(f,10)||0),pre:i}},e=p(s),n=p(u);for(let r=0;r<Math.max(e.nums.length,n.nums.length);r++){const t=(e.nums[r]??0)-(n.nums[r]??0);if(t)return t>0}return e.pre===n.pre?!1:e.pre?n.pre?e.pre>n.pre:!1:!0}export{o as i};

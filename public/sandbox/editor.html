@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>NerveDeck deck editor (sandbox)</title>
+  <script>
+    // Before any module: the app reads the appearance when its modules load.
+    document.documentElement.setAttribute("data-theme",
+      new URLSearchParams(location.search).get("appearance") === "light" ? "light" : "dark");
+  </script>
+  <script type="module" crossorigin src="/sandbox/assets/editor-N3XnEl18.js"></script>
+  <link rel="modulepreload" crossorigin href="/sandbox/assets/soleAction-Duxd2G5n.js">
+  <link rel="modulepreload" crossorigin href="/sandbox/assets/MatrixOverlaySurface-DqeN7eBj.js">
+  <link rel="modulepreload" crossorigin href="/sandbox/assets/glyph-y4FEn74j.js">
+  <link rel="modulepreload" crossorigin href="/sandbox/assets/RingCanvas-6h9V1I0w.js">
+  <link rel="stylesheet" crossorigin href="/sandbox/assets/editor-CBo2HA1X.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
