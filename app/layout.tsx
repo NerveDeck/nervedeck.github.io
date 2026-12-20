@@ -10,7 +10,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 
 const DESCRIPTION =
-  "An overlay that opens under your cursor with the actions for the app you're in, and your phone as a deck, a trackpad, a keyboard, a clicker and a game controller. On every desktop.";
+  "An overlay that opens under your cursor with the actions for the app you're in, and a deck of buttons on your desktop and your phone. On every desktop.";
 /** Set at build time for the beta site (npm run deploy:beta): keeps it out of search engines. */
 const BETA = process.env.NEXT_PUBLIC_NERVEDECK_BETA === "1";
 

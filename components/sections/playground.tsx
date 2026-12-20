@@ -123,13 +123,12 @@ export function Playground({ themes }: { themes: ThemeInfo[] }) {
 
             {/* The screen: a thin black bezel, like the laptop's. Phones in the same theme stand in front of it. */}
             <div className="relative">
-            {/* The deck lies on its side, as on a desk; Mouse and Presenter stand upright. */}
+            {/* One deck lies on its side, as on a desk; another phone stands upright. */}
             <div aria-hidden className="pointer-events-none absolute bottom-[-4%] left-[-4%] z-10 w-[24%] max-md:hidden">
-              <ThemePhone theme={theme} mode="deck" landscape />
+              <ThemePhone theme={theme} landscape />
             </div>
-            <div aria-hidden className="pointer-events-none absolute right-[-3%] bottom-[-4%] z-10 flex w-[21%] items-end gap-[6%] max-md:right-[-2%] max-md:w-[13%] max-md:gap-0">
-              <div className="w-[47%] max-md:hidden"><ThemePhone theme={theme} mode="mouse" /></div>
-              <div className="w-[47%] max-md:w-full"><ThemePhone theme={theme} mode="presenter" /></div>
+            <div aria-hidden className="pointer-events-none absolute right-[-3%] bottom-[-4%] z-10 w-[10%] max-md:right-[-2%] max-md:w-[13%]">
+              <ThemePhone theme={theme} />
             </div>
             <div className="screen">
               <div ref={box} className="relative" style={{ aspectRatio: `${W} / ${H}` }}>

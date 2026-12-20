@@ -164,10 +164,6 @@ export const FAQ: { q: string; a: string }[] = [
     a: "No. The deck is a grid of buttons you can open on your desktop or keep as a sticky panel, and the NerveDeck phone app puts it on your phone or tablet over your Wi-Fi. You approve each device once.",
   },
   {
-    q: "What can the phone do?",
-    a: "Besides the deck, a phone can be a trackpad (or an air mouse you point with), a keyboard with the PC keys your phone lacks, a presentation clicker with a laser pointer and a talk timer, and a game controller. Each mode is off until you turn it on for that phone in NerveDeck. Game controller support depends on your computer's system; the Devices page in NerveDeck shows what yours can do.",
-  },
-  {
     q: "Do plugins cost extra?",
     a: "No. Every plugin is free and included, from voice chat and streaming to music, lights, smart home and code, plus system tools for each desktop. The plugins page lists them all, and anyone can write more with the open-source Rust SDK.",
   },
