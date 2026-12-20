@@ -195,7 +195,7 @@ export function Hero() {
         <motion.p {...rise(0)} className="t-eyebrow">NerveDeck</motion.p>
         <motion.h1 {...rise(0.06)} className="t-hero mt-3 lg:!text-[clamp(52px,4.6vw,80px)]">Everything, one flick away.</motion.h1>
         <motion.p {...rise(0.14)} className="t-lead mx-auto mt-6 max-w-[660px] lg:mx-0">
-          An overlay under your cursor, and your phone as a deck, a trackpad, a keyboard, a clicker and a controller. Both know which app you&rsquo;re in.
+          An overlay under your cursor, and a deck of buttons on your desktop and your phone. Both know which app you&rsquo;re in.
         </motion.p>
         <motion.div {...rise(0.22)} className="mt-9 flex flex-wrap items-center justify-center gap-x-4 gap-y-3 lg:justify-start">
           <DownloadButton />
@@ -237,7 +237,7 @@ export function Hero() {
           {/* A light halo behind and a lit metal edge: a black phone on a near-black backdrop would vanish otherwise. */}
           <div aria-hidden className="pointer-events-none absolute -inset-[22%] rounded-full bg-[radial-gradient(closest-side,rgba(150,170,220,.28),rgba(150,170,220,.08)_60%,transparent)] blur-xl" />
           <div className="relative rounded-[16%/7.5%] p-[2px] shadow-[0_0_0_1px_rgba(255,255,255,.08),0_0_40px_rgba(140,160,210,.18)] [background:linear-gradient(150deg,rgba(255,255,255,.55),rgba(255,255,255,.12)_30%,rgba(255,255,255,.06)_60%,rgba(255,255,255,.35))]">
-            <ThemePhone theme={THEME} mode="deck" cells={scene.deck} cellsKey={scene.app} />
+            <ThemePhone theme={THEME} cells={scene.deck} cellsKey={scene.app} />
           </div>
         </motion.div>
       </motion.div>

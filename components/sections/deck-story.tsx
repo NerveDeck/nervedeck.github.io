@@ -54,7 +54,7 @@ function Caption({ i, p }: { i: number; p: MotionValue<number> }) {
   const Title = "h3";
   return (
     <motion.div style={{ opacity, y }} className="absolute inset-x-0 top-0">
-      <p className="t-eyebrow">The remote · Deck</p>
+      <p className="t-eyebrow">The remote</p>
       <Title className="t-headline mt-1 text-[clamp(32px,4.6vw,58px)]">{BEATS[i].title}</Title>
       <p className="mx-auto mt-3 max-w-[600px] text-[clamp(15px,1.5vw,19px)] leading-snug text-ink-2">{BEATS[i].body}</p>
     </motion.div>
@@ -62,8 +62,8 @@ function Caption({ i, p }: { i: number; p: MotionValue<number> }) {
 }
 
 /**
- * The remote's first mode, the deck, told by scroll (RemoteModes puts it first, under the
- * remote's own tabs; `track` is its scroll track, which those tabs read): the editor on the computer first, then the iPad and the phone come in
+ * The remote's deck, told by scroll (Remote puts it under its heading; `track` is its scroll
+ * track): the editor on the computer first, then the iPad and the phone come in
  * beside it showing the same deck; then the camera moves in on what the deck does that a grid of
  * buttons doesn't: dials, tiles with live state, the remote. The three takes were recorded
  * together (scripts/record-deck.mjs), so a tap on the phone lands in the editor on the same frame;
@@ -102,8 +102,8 @@ export function DeckStory({ track }: { track: RefObject<HTMLDivElement | null> }
       <div ref={track} className="relative h-[580vh]">
         <div className="sticky top-0 flex h-dvh flex-col items-center overflow-hidden">
           {/* The caption sits on its own ground, so a close shot passes under it, not through it. */}
-          {/* Room at the top for the nav and the remote's mode tabs, which float over this stage. */}
-          <div className="relative z-10 w-full shrink-0 bg-bg px-4 pt-[calc(52px+3vh+52px)] sm:px-5">
+          {/* Room at the top for the nav, which floats over this stage. */}
+          <div className="relative z-10 w-full shrink-0 bg-bg px-4 pt-[calc(52px+3vh)] sm:px-5">
             <div className="relative mx-auto h-[190px] max-w-[1040px] text-center sm:h-[200px]">
               {BEATS.map((b, i) => (
                 <Caption key={b.title} i={i} p={p} />
@@ -116,7 +116,7 @@ export function DeckStory({ track }: { track: RefObject<HTMLDivElement | null> }
           <div className="flex w-full justify-center px-4 sm:px-5">
           <motion.div
             style={{ scale: camScale, x: camX, y: camY }}
-            className="relative mt-2 aspect-[4/5] w-full max-w-[min(100%,calc((100dvh-352px)*0.8))] origin-top-left will-change-transform md:aspect-[7/4] md:max-w-[min(1500px,calc((100dvh-352px)*1.75))]"
+            className="relative mt-2 aspect-[4/5] w-full max-w-[min(100%,calc((100dvh-300px)*0.8))] origin-top-left will-change-transform md:aspect-[7/4] md:max-w-[min(1500px,calc((100dvh-300px)*1.75))]"
           >
             <motion.div
               style={{ scale: editorScale, x: editorX, y: editorY }}

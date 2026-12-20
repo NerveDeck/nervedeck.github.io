@@ -6,7 +6,7 @@ import { Integrations } from "@/components/sections/integrations";
 import { Native } from "@/components/sections/native";
 import { Playground } from "@/components/sections/playground";
 import { Pricing } from "@/components/sections/pricing";
-import { RemoteModes } from "@/components/sections/remote-modes";
+import { Remote } from "@/components/sections/remote";
 import { StickyDownload } from "@/components/site/sticky-download";
 import { SectionRail, type RailStop } from "@/components/site/section-rail";
 import { PhoneThemesProvider } from "@/components/phone/screens";
@@ -28,7 +28,7 @@ const SECTIONS: RailStop[] = [
 // Themes and their phone looks are read from the registry on every visit (cached a few minutes).
 export const dynamic = "force-static";
 
-// The story: open the overlay, drive it from your phone (the deck, then every other mode, one section), make it
+// The story: open the overlay, drive it from your phone (the deck), make it
 // yours, plug in your apps, at home on your desktop, one price, then questions and the last door.
 // A download is in the first screen and, after it, in the pill at the bottom.
 export default async function Home() {
@@ -43,7 +43,7 @@ export default async function Home() {
     <PhoneThemesProvider themes={phones}>
       <Hero />
       <OverlayStory />
-      <RemoteModes />
+      <Remote />
       <Playground themes={themes} />
       <Integrations />
       <Native />
