@@ -1,5 +1,11 @@
 # NerveDeck website
 
+[![CI](https://github.com/NerveDeck/nervedeck.github.io/actions/workflows/ci.yml/badge.svg)](https://github.com/NerveDeck/nervedeck.github.io/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/NerveDeck/nervedeck.github.io?style=flat)](https://github.com/NerveDeck/nervedeck.github.io/stargazers)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
+
 The landing page, plugin gallery and theme gallery for [NerveDeck](https://github.com/NerveDeck/nervedeck).
 A static Next.js export (`next build` → `out/`), published with GitHub Pages by `.github/workflows/ci.yml`.
 No server, no analytics, no downloads hosted here: installs and updates come from the app's
@@ -50,13 +56,6 @@ npm run build      # the static site in out/ (fetches the registry's themes firs
 
 To build against a registry that isn't published yet, set `NEXT_PUBLIC_APP_SITE_URL`, for example to
 `https://raw.githubusercontent.com/NerveDeck/nervedeck-registry/master/public`.
-
-## Support
-
-If NerveDeck helps you, you can buy me a coffee on Ko-fi or sponsor the work on GitHub.
-
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
 
 ## License
 
