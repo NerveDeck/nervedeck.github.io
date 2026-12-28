@@ -51,6 +51,13 @@ npm run build      # the static site in out/ (fetches the registry's themes firs
 To build against a registry that isn't published yet, set `NEXT_PUBLIC_APP_SITE_URL`, for example to
 `https://raw.githubusercontent.com/NerveDeck/nervedeck-registry/master/public`.
 
+## Support
+
+If NerveDeck helps you, you can buy me a coffee on Ko-fi or sponsor the work on GitHub.
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-buy_me_a_coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/codewrath)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/HarshalKudale)
+
 ## License
 
 GNU AGPL 3.0 or later, see [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Contributions go under the
