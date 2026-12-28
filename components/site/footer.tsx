@@ -5,7 +5,7 @@ import { Logo } from "./logo";
 const COLUMNS = [
   { title: "Product", items: [["/#overlay", "The overlay"], ["/#remote", "Deck and phone"], ["/themes", "Themes"], ["/plugins", "Plugins"]] },
   { title: "Build", items: [[links.app, "Source code"], [links.sdk, "Rust SDK"], [links.plugins, "Plugin source"], [links.themes, "Theme source"]] },
-  { title: "Help", items: [["/#faq", "FAQ"], [links.issues, "Report a problem"], ["/credits", "Credits"]] },
+  { title: "Help", items: [["/#faq", "FAQ"], [links.issues, "Report a problem"], ["/credits", "Credits"], ["https://ko-fi.com/codewrath", "Buy me a coffee"], ["https://github.com/sponsors/HarshalKudale", "Sponsor"]] },
   { title: "Legal", items: [["/legal/terms", "License"], ["/legal/privacy", "Privacy"]] },
 ] as const;
 
